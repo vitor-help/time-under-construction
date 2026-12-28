@@ -1,0 +1,127 @@
+# English translations for Tempo em Obras.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the Tempo em Obras
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Tempo em Obras 1.0.5\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Idioma do relógio / Clock language"
+msgstr "Clock language"
+
+msgid "Formato de hora"
+msgstr "Time format"
+
+msgid "Formato de data"
+msgstr "Date format"
+
+msgid "Unidade de temperatura"
+msgstr "Temperature unit"
+
+msgid "País para feriados fixos e prioridade na busca"
+msgstr "Country for selected fixed holidays and search priority"
+
+msgid "Largura do Desklet (pixels; ajuste também pelos botões − e +)"
+msgstr "Desklet width (pixels; also adjustable with − and +)"
+
+msgid "Animação"
+msgstr "Animation"
+
+msgid "Efeitos sonoros"
+msgstr "Sound effects"
+
+msgid "Volume"
+msgstr "Volume"
+
+msgid "Conversas e piadas"
+msgstr "Conversations and jokes"
+
+msgid "Visitas do supervisor"
+msgstr "Supervisor visits"
+
+msgid "Reforços"
+msgstr "Reinforcements"
+
+msgid "Clima externo (Open-Meteo)"
+msgstr "Outdoor weather (Open-Meteo)"
+
+msgid "Pesquisar cidade (nome; depois clique em Buscar)"
+msgstr "Find city (name; then click Search)"
+
+msgid "Buscar cidade"
+msgstr "Search city"
+
+msgid "Latitude"
+msgstr "Latitude"
+
+msgid "Longitude"
+msgstr "Longitude"
+
+msgid "Nome da cidade"
+msgstr "City name"
+
+msgid "Silêncio entre 22h e 8h"
+msgstr "Quiet hours (22:00–08:00)"
+
+msgid "Aniversário (DD/MM; vazio desativa)"
+msgstr "Birthday (DD/MM; blank disables)"
+
+msgid "Modo demonstração (minuto a cada 12 segundos)"
+msgstr "Demo mode (minute every 12 seconds)"
+
+msgid "Automático / Automatic"
+msgstr "Automatic"
+
+msgid "24 horas"
+msgstr "24 hours"
+
+msgid "12 horas (AM/PM)"
+msgstr "12 hours (AM/PM)"
+
+msgid "AAAA-MM-DD"
+msgstr "YYYY-MM-DD"
+
+msgid "Brasil"
+msgstr "Brazil"
+
+msgid "Estados Unidos"
+msgstr "United States"
+
+msgid "Espanha"
+msgstr "Spain"
+
+msgid "China"
+msgstr "China"
+
+msgid "Nenhum / Outros"
+msgstr "None / Other"
+
+msgid "Econômico (15 FPS)"
+msgstr "Economy (15 FPS)"
+
+msgid "Normal (30 FPS)"
+msgstr "Normal (30 FPS)"
+
+msgid "Fluido (60 FPS)"
+msgstr "Smooth (60 FPS)"
+
+msgid "Relógio pixel art com trabalhadores animados e diálogos em quatro idiomas."
+msgstr "Pixel art clock with animated workers and dialogues in four languages."
+
+msgid "Tempo em Obras"
+msgstr "Time Under Construction"
+

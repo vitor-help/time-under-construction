@@ -1,0 +1,150 @@
+{
+  "applySettings": {
+    "type": "button",
+    "description": "Apply / Reload settings",
+    "callback": "applySettings"
+  },
+  "language": {
+    "type": "combobox",
+    "default": "en",
+    "description": "Idioma do relógio / Clock language",
+    "options": {
+      "Automático / Automatic": "auto",
+      "Português (Brasil)": "pt",
+      "English": "en",
+      "Español": "es",
+      "简体中文": "zh"
+    }
+  },
+  "clockFormat": {
+    "type": "combobox",
+    "default": "24",
+    "description": "Formato de hora",
+    "options": {
+      "24 horas": "24",
+      "12 horas (AM/PM)": "12"
+    }
+  },
+  "dateFormat": {
+    "type": "combobox",
+    "default": "DM",
+    "description": "Formato de data",
+    "options": {
+      "DD/MM": "DM",
+      "MM/DD": "MD",
+      "AAAA-MM-DD": "ISO"
+    }
+  },
+  "unit": {
+    "type": "combobox",
+    "default": "C",
+    "description": "Unidade de temperatura",
+    "options": {
+      "Celsius (°C)": "C",
+      "Fahrenheit (°F)": "F"
+    }
+  },
+  "country": {
+    "type": "combobox",
+    "default": "none",
+    "description": "País para feriados fixos e prioridade na busca",
+    "options": {
+      "Brasil": "BR",
+      "Estados Unidos": "US",
+      "Espanha": "ES",
+      "China": "CN",
+      "Nenhum / Outros": "none"
+    }
+  },
+  "width": {
+    "type": "spinbutton",
+    "default": 640,
+    "min": 320,
+    "max": 1200,
+    "step": 40,
+    "description": "Largura do Desklet (pixels; ajuste também pelos botões − e +)"
+  },
+  "fps": {
+    "type": "combobox",
+    "default": 30,
+    "options": {
+      "Econômico (15 FPS)": 15,
+      "Normal (30 FPS)": 30,
+      "Fluido (60 FPS)": 60
+    },
+    "description": "Animação"
+  },
+  "sound": {
+    "type": "checkbox",
+    "default": false,
+    "description": "Efeitos sonoros"
+  },
+  "volume": {
+    "type": "scale",
+    "default": 35,
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "description": "Volume"
+  },
+  "dialogues": {
+    "type": "checkbox",
+    "default": true,
+    "description": "Conversas e piadas"
+  },
+  "supervisor": {
+    "type": "checkbox",
+    "default": true,
+    "description": "Visitas do supervisor"
+  },
+  "reinforcements": {
+    "type": "checkbox",
+    "default": true,
+    "description": "Reforços"
+  },
+  "weather": {
+    "type": "checkbox",
+    "default": true,
+    "description": "Clima externo (Open-Meteo)"
+  },
+  "cityQuery": {
+    "type": "entry",
+    "default": "",
+    "description": "Pesquisar cidade (nome; depois clique em Buscar)"
+  },
+  "citySearch": {
+    "type": "button",
+    "description": "Buscar cidade",
+    "callback": "searchCity"
+  },
+  "latitude": {
+    "type": "entry",
+    "default": "",
+    "description": "Latitude"
+  },
+  "longitude": {
+    "type": "entry",
+    "default": "",
+    "description": "Longitude"
+  },
+  "city": {
+    "type": "entry",
+    "default": "",
+    "description": "Nome da cidade"
+  },
+  "quiet": {
+    "type": "checkbox",
+    "default": false,
+    "description": "Silêncio entre 22h e 8h"
+  },
+  "birthday": {
+    "type": "entry",
+    "default": "",
+    "description": "Aniversário (DD/MM; vazio desativa)"
+  },
+  "demo": {
+    "type": "checkbox",
+    "default": false,
+    "description": "Modo demonstração (minuto a cada 12 segundos)"
+  }
+}

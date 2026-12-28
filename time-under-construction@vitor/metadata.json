@@ -1,0 +1,9 @@
+{
+  "uuid": "time-under-construction@vitor",
+  "name": "Time Under Construction",
+  "description": "Relógio pixel art com trabalhadores animados e diálogos em quatro idiomas. Criado por Vitor Myra Moreira, entusiasta de tecnologia, software livre e inovação.",
+  "version": "1.0.9",
+  "prevent-decorations": true,
+  "max-instances": 1,
+  "author": "Vitor Myra Moreira"
+}
