@@ -1,0 +1,20 @@
+=== tests/dialogues.js
+Dialogue regression PASS
+=== tests/equipment-and-clicks.js
+Interrupted meal not credited
+=== tests/pranks.js
+Helmet removal, return, auto recovery, speech, segment repair, inventory PASS
+=== tests/profiles.js
+Profiles, work/rest, gifts, memory, persistence, drag, achievements, shift and one-hour clock PASS
+=== tests/renderer-smoke.js
+Renderer smoke test { scenes: 90, rendered: 2160, drawCalls: 1891377 }
+=== tests/simulation.js
+PASS rematch
+=== tests/system-monitor.js
+System parsing, async sampling, enable/disable, error visibility, native right-click propagation PASS
+=== tests/weather-and-stories.js
+Story: branch, cooldown, completion, duplicate credit and crew pause/resume PASS
+=== tests/weather-sync.js
+Cloud codes, unknown weather, heat with clouds, cloud cover, resume gap, stale chat PASS
+=== tests/world.js
+World actions, expiry, gift animation state, limits, customization PASS

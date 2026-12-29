@@ -1,0 +1,24 @@
+==== tempo-test-dialogues.js.log
+Dialogue regression PASS
+==== tempo-test-equipment-and-clicks.js.log
+Interrupted meal not credited
+==== tempo-test-lifecycle-cache.js.log
+Owned source deduplication, execution, cancellation and removal PASS
+==== tempo-test-pranks.js.log
+Helmet removal, return, auto recovery, speech, segment repair, inventory PASS
+==== tempo-test-profiles.js.log
+Profiles, work/rest, gifts, memory, persistence, drag, achievements, shift and one-hour clock PASS
+==== tempo-test-renderer-smoke.js.log
+Renderer smoke test { scenes: 90, rendered: 2160, drawCalls: 1891355 }
+==== tempo-test-simulation.js.log
+PASS rematch
+==== tempo-test-system-monitor.js.log
+System parsing, async sampling, enable/disable, error visibility, native right-click propagation PASS
+==== tempo-test-weather-and-stories.js.log
+Story: branch, cooldown, completion, duplicate credit and crew pause/resume PASS
+==== tempo-test-weather-sync.js.log
+Cloud codes, unknown weather, heat with clouds, cloud cover, resume gap, stale chat PASS
+==== tempo-test-world.js.log
+World actions, expiry, gift animation state, limits, customization PASS
+Bounded history and frame counters PASS
+72h simulation: timeout, no result

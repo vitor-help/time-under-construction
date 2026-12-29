@@ -1,0 +1,6 @@
+# Publication checklist
+
+1. Confirm redistribution rights for every sound and graphic, replace the existing draft screenshot with a real screenshot of this candidate, and complete real Cinnamon tests (72 hours, offline, suspend/resume, migration, repeated add/remove, memory and all languages).
+2. Validate this candidate using `./validate-publication.sh ~/Projetos/Pessoal/cinnamon-spices-desklets` after moving any existing candidate outside that repository. The script intentionally refuses to overwrite.
+3. Fork https://github.com/linuxmint/cinnamon-spices-desklets under vitor-help. In the cloned official repo add a remote `git remote add fork git@github.com:vitor-help/cinnamon-spices-desklets.git` (or check existing remotes). Create a branch `git switch -c add-time-under-construction`. Stage only `git add -- time-under-construction@vitor`. Review `git diff --cached --stat` and `git diff --cached`, commit, push the branch to fork, open a pull request against linuxmint/cinnamon-spices-desklets. Do not submit before completing step 1 and validation. The maintainers determine acceptance.
+4. The standalone project repository is https://github.com/vitor-help/time-under-construction. Keep development source, scripts and tests there; submit only the Spices candidate to the official repository. No remote operations were performed in preparing this package.

@@ -1,0 +1,28 @@
+=== diagnostics
+Bounded history and frame counters PASS
+=== dialogues
+pt 7 1105 speech samples
+pt 16 1062 speech samples
+pt 23 1084 speech samples
+en 7 1065 speech samples
+en 16 1070 speech samples
+en 23 1105 speech samples
+es 7 1097 speech samples
+es 16 1039 speech samples
+es 23 1049 speech samples
+zh 7 1097 speech samples
+zh 16 1078 speech samples
+zh 23 1070 speech samples
+Dialogue regression PASS
+=== lifecycle-cache
+Owned source deduplication, execution, cancellation and removal PASS
+=== pranks
+Helmet removal, return, auto recovery, speech, segment repair, inventory PASS
+=== profiles
+Profiles, work/rest, gifts, memory, persistence, drag, achievements, shift and one-hour clock PASS
+=== system-monitor
+System parsing, async sampling, enable/disable, error visibility, native right-click propagation PASS
+=== weather-sync
+Cloud codes, unknown weather, heat with clouds, cloud cover, resume gap, stale chat PASS
+=== world
+World actions, expiry, gift animation state, limits, customization PASS

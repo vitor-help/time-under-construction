@@ -1,0 +1,234 @@
+==== tests/dialogues.js
+pt 7 1052 speech samples
+pt 16 1105 speech samples
+pt 23 1065 speech samples
+en 7 1097 speech samples
+en 16 1097 speech samples
+en 23 1105 speech samples
+es 7 1090 speech samples
+es 16 1068 speech samples
+es 23 1097 speech samples
+zh 7 1084 speech samples
+zh 16 1105 speech samples
+zh 23 1105 speech samples
+Dialogue regression PASS
+==== tests/equipment-and-clicks.js
+Inventory/equipment {
+  truck: 1,
+  cart: 2688,
+  crane: 508,
+  flight: 99,
+  delivered: 11,
+  late: 0
+}
+Click -> water -> thirst 48.45302999999894
+Interrupted meal not credited
+==== tests/pranks.js
+Helmet removal, return, auto recovery, speech, segment repair, inventory PASS
+==== tests/profiles.js
+Profiles, work/rest, gifts, memory, persistence, drag, achievements, shift and one-hour clock PASS
+==== tests/renderer-smoke.js
+Renderer smoke test { scenes: 90, rendered: 2160, drawCalls: 1894201 }
+==== tests/simulation.js
+{
+  stats: { scenes: 600, blocks: 2436, events: 112, clicks: 0 },
+  stories: 43,
+  abandoned: 4,
+  gameWins: { '0': 8, '1': 4, '2': 4, '3': 2 },
+  counts: {
+    night: 1,
+    coffee: 138,
+    coat: 17,
+    tea: 88,
+    picnic: 15,
+    catfeed: 17,
+    sandwich: 6,
+    radio: 18,
+    rematch: 8,
+    afterGame: 19,
+    celebrate: 17,
+    quietTruce: 11,
+    pizza: 10,
+    victoryDance: 11,
+    chess: 1,
+    cachaca: 2,
+    tournament: 10,
+    coffeeDebt: 17,
+    photoMemory: 16,
+    water: 51,
+    reconcile: 4,
+    catTax: 4,
+    catplay: 10,
+    delivery: 3,
+    gardenBreak: 11,
+    snackShare: 14,
+    raincoat: 7,
+    cookie: 3,
+    shelter: 9,
+    warmup: 1,
+    breakfast: 1,
+    inspection: 6,
+    newspaper: 1,
+    umbrella: 2,
+    domino: 1,
+    bench: 3,
+    catpet: 5,
+    lunch: 1,
+    juice: 1,
+    cards: 1,
+    none: 2,
+    bbq: 4,
+    afternoon: 1,
+    towel: 8,
+    fruit: 1,
+    shade: 10,
+    fan: 8,
+    binoculars: 1,
+    broom: 1,
+    evening: 1,
+    phone: 1,
+    toolbox: 1
+  },
+  events: { boss: 822, laugh: 670, remove: 2439, place: 2436 },
+  fail: [],
+  late: 0,
+  needs: {
+    '0': {
+      energy: 100,
+      thirst: 28.005129999992327,
+      hunger: 27.852080000036814,
+      coffee: 62.96400000000227,
+      mood: 100,
+      patience: 100,
+      affinity: 50,
+      minutes: 653.1883333327555,
+      blocks: 321,
+      interactions: 0,
+      memory: null,
+      completed: 282,
+      last: 'photoMemory',
+      history: [Array],
+      lastNeeds: [Object]
+    },
+    '1': {
+      energy: 93.58950000000824,
+      thirst: 64.07870000001846,
+      hunger: 31.46507499999912,
+      coffee: 9.471000000000007,
+      mood: 100,
+      patience: 100,
+      affinity: 50,
+      minutes: 789.8783333326312,
+      blocks: 571,
+      interactions: 0,
+      memory: null,
+      completed: 318,
+      last: 'towel',
+      history: [Array],
+      lastNeeds: [Object]
+    },
+    '2': {
+      energy: 100,
+      thirst: 40.56508799998141,
+      hunger: 19.694000000016757,
+      coffee: 50.37120000002046,
+      mood: 100,
+      patience: 100,
+      affinity: 50,
+      minutes: 650.1216666660916,
+      blocks: 720,
+      interactions: 0,
+      memory: null,
+      completed: 282,
+      last: 'photoMemory',
+      history: [Array],
+      lastNeeds: [Object]
+    },
+    '3': {
+      energy: 95.39874999999893,
+      thirst: 48.385450000001384,
+      hunger: 34.69192500000113,
+      coffee: 4.879000000000073,
+      mood: 100,
+      patience: 100,
+      affinity: 50,
+      minutes: 789.8783333326312,
+      blocks: 431,
+      interactions: 0,
+      memory: null,
+      completed: 318,
+      last: 'towel',
+      history: [Array],
+      lastNeeds: [Object]
+    },
+    '4': {
+      energy: 100,
+      thirst: 10,
+      hunger: 15,
+      coffee: 100,
+      mood: 100,
+      patience: 100,
+      affinity: 50,
+      minutes: 171.80833333319333,
+      blocks: 393,
+      interactions: 0,
+      memory: null,
+      completed: 0,
+      last: null,
+      history: [],
+      lastNeeds: {}
+    }
+  },
+  cat: {
+    x: -30,
+    goal: -30,
+    face: -1,
+    mode: 'hide',
+    next: 86412.00000054126,
+    visits: 2397,
+    hunger: 35.217500000001145,
+    affection: 76.56999999999506
+  }
+}
+PASS breakfast
+PASS lunch
+PASS afternoon
+PASS night
+PASS pizza
+PASS bbq
+PASS fan
+PASS towel
+PASS raincoat
+PASS catfeed
+PASS catpet
+PASS delivery
+PASS celebrate
+PASS shade
+PASS shelter
+PASS warmup
+PASS evening
+PASS inspection
+PASS catplay
+PASS picnic
+PASS coffeeDebt
+PASS victoryDance
+PASS reconcile
+PASS catTax
+PASS afterGame
+PASS tournament
+PASS photoMemory
+PASS stormPrep
+PASS gardenBreak
+PASS quietTruce
+PASS snackShare
+PASS rematch
+==== tests/system-monitor.js
+System parsing, async sampling, enable/disable, error visibility, native right-click propagation PASS
+==== tests/weather-and-stories.js
+Weather: dry storm, wet storm, inconsistent wet code, invalid payload PASS
+Story: branch, cooldown, completion, duplicate credit and crew pause/resume PASS
+==== tests/weather-sync.js
+Cloud codes, unknown weather, heat with clouds, cloud cover, resume gap, stale chat PASS
+==== tests/world.js
+World actions, expiry, gift animation state, limits, customization PASS
+Owned source deduplication, execution, cancellation and removal PASS

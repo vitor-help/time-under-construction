@@ -1,0 +1,20 @@
+=== tests/dialogues.js ===
+0
+=== tests/equipment-and-clicks.js ===
+0
+=== tests/pranks.js ===
+0
+=== tests/profiles.js ===
+0
+=== tests/renderer-smoke.js ===
+0
+=== tests/simulation.js ===
+0
+=== tests/system-monitor.js ===
+0
+=== tests/weather-and-stories.js ===
+0
+=== tests/weather-sync.js ===
+0
+=== tests/world.js ===
+0
